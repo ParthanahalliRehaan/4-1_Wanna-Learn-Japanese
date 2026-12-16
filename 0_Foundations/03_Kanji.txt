@@ -1,0 +1,551 @@
+# **03 - Kanji Fundamentals (漢字の基礎)**
+
+## **1. Overview**
+
+Kanji (漢字) are Chinese-origin characters used in Japanese writing.
+
+Unlike Hiragana and Katakana, which primarily represent sounds, Kanji generally carry meaning.
+
+Examples:
+
+| Kanji | Basic meaning    |
+| ----- | ---------------- |
+| 山     | Mountain         |
+| 水     | Water            |
+| 火     | Fire             |
+| 木     | Tree / Wood      |
+| 人     | Person           |
+| 学     | Study / Learning |
+| 日     | Sun / Day        |
+| 月     | Moon             |
+
+A crucial distinction:
+
+**A Kanji is a character, whereas a Kotoba is a word.**
+
+For example:
+
+- 学 is a Kanji.
+- 学校 (がっこう) is a Kotoba meaning school.
+- 学生 (がくせい) is a Kotoba meaning student.
+
+One Kanji can appear in many different words and have different readings depending on the word.
+
+## **2. Kanji, Components and Radicals**
+
+To understand how Kanji are constructed, you must distinguish three concepts:
+
+1. Kanji (漢字)
+2. Components (構成要素)
+3. Radicals / Bushu (部首)
+
+### **A. Kanji (漢字)**
+
+A complete character that carries meaning.
+
+Examples: 休、明、森、好
+
+### **B. Components (構成要素)**
+
+Components are the smaller identifiable parts that combine to form a Kanji.
+
+Examples:
+
+| Kanji | Components |
+| ----- | ---------- |
+| 休     | 亻 + 木      |
+| 明     | 日 + 月      |
+| 林     | 木 + 木      |
+| 森     | 木 + 木 + 木  |
+| 好     | 女 + 子      |
+
+Consider 休:
+
+# **休**
+
+# **亻**
+
+Person
+
+# **+**
+
+# **木**
+
+Tree
+
+休 = Person + Tree
+
+A traditional mnemonic: a person resting beside a tree.
+
+Components help us recognise, analyse and remember Kanji.
+
+**Important:** Component meanings are sometimes useful mnemonics, but they do not necessarily represent the actual historical origin of a Kanji.
+
+### **C. Bushu / Radical (部首)**
+
+Bushu refers to the principal component used to classify a Kanji in dictionaries.
+
+Think of Bushu as a Kanji's dictionary classification label.
+
+Examples:
+
+| Kanji | Bushu | Meaning of Bushu |
+| ----- | ----- | ---------------- |
+| 海     | 氵     | Water            |
+| 河     | 氵     | Water            |
+| 林     | 木     | Tree             |
+| 語     | 言     | Speech           |
+| 好     | 女     | Woman            |
+
+The important distinction:
+
+- Component = any identifiable structural part of a Kanji.
+- Bushu = the principal radical used for dictionary classification.
+- Kanji = the complete character.
+
+**Every Bushu is a component, but not every component is a Bushu.**
+
+A Kanji can contain multiple components but is generally assigned one principal dictionary radical.
+
+## **3. The 7 Common Positions of Bushu**
+
+Radicals are traditionally classified according to their position and shape within a Kanji.
+
+| Position    | Japanese name | Example |
+| ----------- | ------------- | ------- |
+| Left        | 偏 (へん)        | 氵 in 海  |
+| Right       | 旁 (つくり)       | 刂 in 刻  |
+| Top         | 冠 (かんむり)      | 艹 in 花  |
+| Bottom      | 脚 (あし)        | 心 in 想  |
+| Enclosing   | 構 (かまえ)       | 門 in 間  |
+| Left-top    | 垂 (たれ)        | 广 in 店  |
+| Left-bottom | 繞 (にょう)       | 辶 in 近  |
+
+These categories describe where a radical appears within a character.
+
+## **4. Common Bushu and Their Variations**
+
+Some radicals change their appearance depending on their position within a Kanji.
+
+| Original form | Modified form | Meaning        | Example |
+| ------------- | ------------- | -------------- | ------- |
+| 人             | 亻             | Person         | 休       |
+| 水             | 氵             | Water          | 海       |
+| 心             | 忄             | Heart          | 情       |
+| 手             | 扌             | Hand           | 持       |
+| 火             | 灬             | Fire           | 点       |
+| 犬             | 犭             | Dog            | 猫       |
+| 艸             | 艹             | Grass          | 花       |
+| 言             | 訁             | Speech         | 語       |
+| 糸             | 糹             | Thread         | 紙       |
+| 示             | 礻             | Altar / Ritual | 神       |
+
+These are known as positional or variant forms of radicals.
+
+Recognising them helps you identify components even when their appearance changes.
+
+## **5. The 214 Kangxi Radicals (康熙部首)**
+
+The traditional Kangxi Dictionary system organises Kanji using **214 radicals**.
+
+They are numbered and arranged according to stroke count.
+
+Examples:
+
+| Radical | Meaning | Example Kanji |
+| ------- | ------- | ------------- |
+| 一       | One     | 三             |
+| 人       | Person  | 休             |
+| 口       | Mouth   | 味             |
+| 心       | Heart   | 思             |
+| 手       | Hand    | 持             |
+| 水       | Water   | 海             |
+| 木       | Tree    | 林             |
+| 火       | Fire    | 焼             |
+| 言       | Speech  | 語             |
+| 金       | Metal   | 銀             |
+
+You do not need to memorise all 214 immediately.
+
+However, learning common radicals will make recognising unfamiliar Kanji much easier.
+
+### **Important clarifications**
+
+1. A radical is not necessarily the component that contributes most to a Kanji's meaning.
+2. Not all radicals appear in their original form.
+3. A Kanji can contain multiple components but is generally assigned one principal dictionary radical.
+4. Not every component provides a reliable clue to a Kanji's meaning.
+5. Bushu classification and Kanji etymology are different things.
+
+## **6. Types of Kanji Structure**
+
+Kanji can also be understood through their structural arrangements.
+
+| Structure        | Description                              | Example |
+| ---------------- | ---------------------------------------- | ------- |
+| Single structure | A single indivisible character structure | 人、山、木   |
+| Left-right       | Components arranged side by side         | 休、明     |
+| Top-bottom       | Components arranged vertically           | 花、草     |
+| Enclosure        | One component surrounds another          | 国、回     |
+| Complex          | More complicated arrangements            | 品、森     |
+
+These describe how a Kanji is visually constructed, not necessarily how its meaning originated.
+
+## **7. Rikusho (六書) - Six Categories of Kanji Formation**
+
+Rikusho is a traditional classification system that explains six ways Kanji are formed or used.
+
+The six categories are:
+
+### **1. Shōkei (象形) - Pictographs**
+
+Characters developed from simplified drawings of objects.
+
+| Kanji | Original idea |
+| ----- | ------------- |
+| 山     | Mountain      |
+| 木     | Tree          |
+| 日     | Sun           |
+| 月     | Moon          |
+| 口     | Mouth         |
+
+Think of these as ancient drawings that gradually became standardised characters.
+
+### **2. Shiji (指事) - Simple Ideographs**
+
+Characters that represent abstract ideas through symbols or markings.
+
+| Kanji | Meaning |
+| ----- | ------- |
+| 上     | Above   |
+| 下     | Below   |
+| 一     | One     |
+| 二     | Two     |
+| 三     | Three   |
+
+### **3. Kaii (会意) - Associative Compounds**
+
+Characters formed by combining components to express an idea.
+
+| Kanji | Components | Associated idea |
+| ----- | ---------- | --------------- |
+| 休     | 亻 + 木      | Rest            |
+| 林     | 木 + 木      | Grove           |
+| 森     | 木 + 木 + 木  | Forest          |
+
+### **4. Keisei (形声) - Phono-semantic Compounds**
+
+This is an especially important category.
+
+A Kanji combines:
+
+- **Semantic component:** Gives a clue about the meaning.
+- **Phonetic component:** Gives a clue about the pronunciation.
+
+Examples:
+
+| Kanji | Semantic component | Phonetic component |
+| ----- | ------------------ | ------------------ |
+| 河     | 氵 (Water)          | 可                  |
+| 海     | 氵 (Water)          | 每                  |
+| 晴     | 日 (Sun)            | 青                  |
+
+The semantic component provides a meaning-related clue, while the phonetic component provides a historical pronunciation-related clue.
+
+**Important:** The phonetic component does not guarantee the modern Japanese reading. It is a clue, not a pronunciation rule.
+
+### **5. Tenchū (転注) - Derivative Characters**
+
+A traditional category involving the extension or related use of meanings.
+
+Its exact interpretation is debated, so you only need to recognise the term for now.
+
+### **6. Kasha (仮借) - Phonetic Borrowing**
+
+Using an existing character to represent another word because of its sound, rather than its original meaning.
+
+This is a historical principle in Chinese writing that influenced Kanji.
+
+**For JLPT preparation, understanding the first four categories is generally more useful than memorising the historical details of all six.**
+
+## **8. Onyomi (音読み) and Kunyomi (訓読み)**
+
+This is one of the most important concepts in Kanji learning.
+
+A Kanji can have multiple readings.
+
+There are two broad reading categories.
+
+### **A. Onyomi (音読み) - Chinese-derived reading**
+
+Onyomi readings originate from historical Chinese pronunciations adapted into Japanese.
+
+Example:
+
+**学**
+
+\- Onyomi: ガク (gaku)
+
+Commonly appears in compounds:
+
+| Word | Reading | Meaning    |
+| ---- | ------- | ---------- |
+| 学校   | がっこう    | School     |
+| 学生   | がくせい    | Student    |
+| 大学   | だいがく    | University |
+
+### **B. Kunyomi (訓読み) - Native Japanese reading**
+
+Kunyomi readings are native Japanese words associated with the meaning of a Kanji.
+
+Example:
+
+**学**
+
+\- Kunyomi: まなぶ (manabu) = To learn
+
+### **C. Comparing Onyomi and Kunyomi**
+
+| Kanji | Onyomi | Kunyomi |
+| ----- | ------ | ------- |
+| 山     | サン     | やま      |
+| 水     | スイ     | みず      |
+| 火     | カ      | ひ       |
+| 人     | ジン・ニン  | ひと      |
+| 学     | ガク     | まなぶ     |
+| 食     | ショク    | たべる     |
+
+### **D. When do we use them?**
+
+A useful general tendency:
+
+| Situation                          | Common reading |
+| ---------------------------------- | -------------- |
+| Kanji compounds (熟語)               | Onyomi         |
+| Kanji with Hiragana endings (送り仮名) | Kunyomi        |
+| Standalone Kanji words             | Often Kunyomi  |
+
+Examples:
+
+- 学校 → がっこう (Onyomi + Onyomi)
+- 食べる → たべる (Kunyomi)
+- 山 → やま (Kunyomi)
+
+**Warning:** These are tendencies, not strict rules. Japanese has many exceptions, including words with mixed readings and special readings.
+
+## **9. Jukugo (熟語) - Kanji Compounds**
+
+Jukugo refers to compound words, particularly words formed by combining multiple Kanji.
+
+Examples:
+
+| Word | Reading | Meaning |
+| ---- | ------- | ------- |
+| 学校   | がっこう    | School  |
+| 日本   | にほん     | Japan   |
+| 電車   | でんしゃ    | Train   |
+| 火山   | かざん     | Volcano |
+| 学生   | がくせい    | Student |
+
+### **Common reading patterns in Jukugo**
+
+**1. Onyomi + Onyomi**
+
+A very common pattern in Kanji compounds.
+
+- 学校 (がっこう)
+- 電車 (でんしゃ)
+- 日本 (にほん)
+
+**2. Kunyomi + Kunyomi**
+
+- 山道 (やまみち) = Mountain path
+- 手紙 (てがみ) = Letter
+
+**3. Mixed readings**
+
+A compound can combine Onyomi and Kunyomi.
+
+- 重箱 (じゅうばこ)
+- 湯桶 (ゆとう)
+
+These two terms also name traditional reading patterns:
+
+- 重箱読み: Onyomi followed by Kunyomi.
+- 湯桶読み: Kunyomi followed by Onyomi.
+
+### **Important distinction**
+
+Not every word containing multiple Kanji follows the same reading pattern.
+
+You must learn the actual vocabulary reading rather than blindly applying Onyomi or Kunyomi rules.
+
+## **10. Okurigana (送り仮名)**
+
+Okurigana are Hiragana attached to Kanji to complete a word, often showing grammatical information.
+
+Examples:
+
+| Word | Reading | Meaning          |
+| ---- | ------- | ---------------- |
+| 食べる  | たべる     | To eat           |
+| 見る   | みる      | To see           |
+| 高い   | たかい     | Expensive / High |
+| 新しい  | あたらしい   | New              |
+| 書いた  | かいた     | Wrote            |
+
+The Kanji provides the core lexical meaning, while the Hiragana completes the word and helps express its grammatical form.
+
+## **11. Furigana (振り仮名)**
+
+Furigana are small Hiragana or Katakana written alongside or above Kanji to indicate pronunciation.
+
+Example:
+
+# **日本語**
+
+#### **にほんご**
+
+The reading of 日本語 is にほんご.
+
+Common uses:
+
+- Children's books.
+- Learning materials.
+- Uncommon Kanji.
+- Difficult names.
+- Manga and novels.
+
+**Difference:**
+
+- Okurigana: Hiragana that forms part of the written word.
+- Furigana: Small kana that indicate how Kanji should be read.
+
+## **12. Nanori (名乗り) - Name Readings**
+
+Nanori are special Kanji readings used primarily in Japanese names.
+
+Some Kanji have readings in names that differ from their usual Onyomi and Kunyomi.
+
+For example, 一 can be read as:
+
+- いち (ichi)
+- ひとつ (hitotsu)
+- かず (kazu), in certain names
+
+Names can have unusual readings, so they often need to be learned individually.
+
+## **13. Rendaku (連濁) - Sequential Voicing**
+
+Rendaku is a sound change in which the initial consonant of the second element of a compound becomes voiced.
+
+Examples:
+
+| Original elements | Combined word | Reading |
+| ----------------- | ------------- | ------- |
+| 花 (はな) + 火 (ひ)    | 花火            | はなび     |
+| 人 (ひと) + 人 (ひと)   | 人々            | ひとびと    |
+| 手 (て) + 紙 (かみ)    | 手紙            | てがみ     |
+
+Notice:
+
+- ひ becomes び.
+- か becomes が in the relevant compound pattern.
+
+Rendaku does not happen in every compound. There are conditions and exceptions.
+
+## **14. Sokuon Changes in Kanji Compounds**
+
+When Kanji combine, their readings can undergo sound changes, including consonant doubling.
+
+Examples:
+
+| Word | Reading |
+| ---- | ------- |
+| 学校   | がっこう    |
+| 一冊   | いっさつ    |
+| 発表   | はっぴょう   |
+| 鉄道   | てつどう    |
+
+These changes are part of natural Japanese pronunciation and vocabulary learning.
+
+## **15. Stroke Count and Stroke Order**
+
+### **A. Stroke count (画数・かくすう)**
+
+The number of individual strokes used to write a Kanji.
+
+Examples:
+
+| Kanji | Stroke count |
+| ----- | ------------ |
+| 一     | 1            |
+| 人     | 2            |
+| 山     | 3            |
+| 木     | 4            |
+| 学     | 8            |
+| 語     | 14           |
+
+### **B. Stroke order (筆順・ひつじゅん)**
+
+The conventional sequence in which strokes are written.
+
+Common principles:
+
+1. Top to bottom.
+2. Left to right.
+3. Horizontal before vertical in many intersecting structures.
+4. Outside before inside.
+5. Close an enclosing structure after writing its contents, in common patterns.
+
+Correct stroke order helps with handwriting, character recognition, and dictionary lookup.
+
+## **16. Important Concepts: Quick Reference**
+
+| Japanese term | Meaning                           |
+| ------------- | --------------------------------- |
+| 漢字            | Kanji                             |
+| 構成要素          | Components                        |
+| 部首            | Bushu / Radical                   |
+| 偏             | Left-side radical position        |
+| 旁             | Right-side radical position       |
+| 冠             | Top radical position              |
+| 脚             | Bottom radical position           |
+| 構             | Enclosing radical position        |
+| 垂             | Left-top radical position         |
+| 繞             | Left-bottom radical position      |
+| 康熙部首          | Kangxi radicals                   |
+| 六書            | Six categories of Kanji formation |
+| 象形            | Pictographs                       |
+| 指事            | Simple ideographs                 |
+| 会意            | Associative compounds             |
+| 形声            | Phono-semantic compounds          |
+| 音読み           | Onyomi                            |
+| 訓読み           | Kunyomi                           |
+| 熟語            | Kanji compounds                   |
+| 送り仮名          | Okurigana                         |
+| 振り仮名          | Furigana                          |
+| 名乗り           | Name readings                     |
+| 連濁            | Sequential voicing                |
+| 画数            | Stroke count                      |
+| 筆順            | Stroke order                      |
+
+## **17. Concept Check**
+
+1. What is the difference between a Kanji, a component and a Bushu?
+2. What is the purpose of Bushu?
+3. What are the seven common positional categories of Bushu?
+4. Why do some radicals have modified forms?
+5. What are the 214 Kangxi radicals?
+6. What is the difference between Kanji structure and Kanji formation?
+7. What are the six categories of Rikusho?
+8. What is the difference between Shōkei and Kaii?
+9. What is Keisei, and what are its two components?
+10. What is the difference between Onyomi and Kunyomi?
+11. What does Jukugo mean?
+12. What are 重箱読み and 湯桶読み?
+13. What is the difference between Furigana and Okurigana?
+14. What is Nanori?
+15. What happens during Rendaku?
+16. Why shouldn't you assume every Kanji compound uses Onyomi?
+17. What are stroke count and stroke order?

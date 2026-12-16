@@ -1,0 +1,24 @@
+japanese-mastery/
+│
+├── README.md
+│
+├── 0-Foundations/
+│   ├── 01-Writing-System.md
+│   ├── 02-Reading-and-Writing.md
+│   ├── 03-Kanji.md
+│   ├── 04-Vocabulary.md
+│   └── 05-Grammar.md
+│
+├── Dawn-0/
+│   ├── Kanji.md
+│   ├── Kotoba.md
+│   ├── Grammar.md
+│   └── Reading.md
+│
+├── Dawn-1/
+│   ├── Kanji.md
+│   ├── Kotoba.md
+│   ├── Grammar.md
+│   └── Reading.md
+│
+└── ...

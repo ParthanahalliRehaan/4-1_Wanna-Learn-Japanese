@@ -1,0 +1,607 @@
+# **05 - Grammar Fundamentals (文法の基礎)**
+
+## **1. Overview**
+
+Japanese grammar (文法・ぶんぽう) describes how words are organised and modified to create meaningful sentences.
+
+Unlike English, Japanese generally follows a Subject–Object–Verb (SOV) structure.
+
+For example:
+
+**English:** I eat an apple.
+
+**Japanese:** 私はりんごを食べます。
+
+Breakdown:
+
+| Japanese | Function | Meaning |
+| -------- | -------- | ------- |
+| 私は       | Topic    | I       |
+| りんごを     | Object   | Apple   |
+| 食べます     | Verb     | Eat     |
+
+The verb generally appears at the end of the sentence.
+
+Japanese grammar involves several major concepts:
+
+- Sentence structure.
+- Particles.
+- Conjugation.
+- Tense and aspect.
+- Negation.
+- Adjectives.
+- Modifiers and clauses.
+- Politeness.
+- Sentence patterns.
+
+## **2. Japanese Sentence Structure**
+
+### **A. Basic SOV Structure**
+
+Japanese typically follows:
+
+**Subject + Object + Verb**
+
+Example:
+
+私は水を飲みます。
+
+I drink water.
+
+- 私 (わたし) = I
+- 水 (みず) = Water
+- 飲みます (のみます) = Drink
+
+Compare:
+
+| English             | Japanese   |
+| ------------------- | ---------- |
+| I eat rice.         | 私はご飯を食べます。 |
+| I read a book.      | 私は本を読みます。  |
+| I watch television. | 私はテレビを見ます。 |
+
+### **B. Topic–Comment Structure**
+
+Japanese frequently organises sentences around a topic rather than explicitly stating a subject.
+
+Example:
+
+私は学生です。
+
+As for me, I am a student.
+
+Here:
+
+- 私 = Topic.
+- は = Topic marker.
+- 学生です = Comment about the topic.
+
+This is why は is extremely important in Japanese.
+
+### **C. Subject Omission**
+
+Japanese frequently omits subjects and pronouns when the context makes them clear.
+
+Example:
+
+食べます。
+
+Depending on context, this could mean:
+
+- I eat.
+- You eat.
+- He eats.
+- She eats.
+
+Japanese does not require an explicitly stated subject in every sentence.
+
+## **3. Particles (助詞)**
+
+Particles are grammatical markers attached to words or phrases.
+
+They indicate relationships such as topic, subject, object, destination, location, possession and more.
+
+They are among the most important elements of Japanese grammar.
+
+### **Common particles**
+
+| Particle | Main function                 | Example   |
+| -------- | ----------------------------- | --------- |
+| は        | Topic                         | 私は学生です。   |
+| が        | Subject                       | 猫がいます。    |
+| を        | Direct object                 | 水を飲みます。   |
+| に        | Time / Destination / Location | 学校に行きます。  |
+| で        | Place of action / Means       | 学校で勉強します。 |
+| の        | Possession / Modification     | 私の本       |
+| と        | With / And / Quotation        | 友達と行きます。  |
+| も        | Also / Too                    | 私も学生です。   |
+| へ        | Direction                     | 日本へ行きます。  |
+| から       | From                          | 九時から      |
+| まで       | Until / Up to                 | 五時まで      |
+| より       | Comparison / From             | 私より高い。    |
+| か        | Question marker               | 学生ですか。    |
+| ね        | Seeking agreement             | いいですね。    |
+| よ        | Emphasis / Information        | おいしいですよ。  |
+
+### **Important distinction: は vs が**
+
+These two particles are often confusing.
+
+**は:** Marks the topic of the sentence.
+
+**が:** Marks the subject, often identifying or highlighting what performs the action or has the stated property.
+
+Example:
+
+- 私は学生です。 = As for me, I am a student.
+- 私が学生です。 = I am the one who is a student.
+
+The exact distinction depends on context, but this is a useful starting point.
+
+## **4. Copula (コピュラ)**
+
+A copula connects a subject or topic with a description or identity.
+
+Japanese commonly uses:
+
+- です (polite).
+- だ (plain).
+
+Examples:
+
+| Japanese | Meaning       |
+| -------- | ------------- |
+| 学生です。    | Am a student. |
+| 学生だ。     | Am a student. |
+| 静かです。    | Is quiet.     |
+| 静かだ。     | Is quiet.     |
+
+The copula is not identical to English "to be" in every situation.
+
+For example, Japanese uses different structures for existence:
+
+- いる = To exist / Be present (living things).
+- ある = To exist / Be present (non-living things).
+
+## **5. Verb Groups (動詞のグループ)**
+
+Japanese verbs are divided into three major conjugation groups.
+
+Understanding these groups is essential because they determine how verbs change.
+
+### **A. Godan verbs (五段動詞)**
+
+Also called Group 1 verbs.
+
+Examples:
+
+- 書く (かく) = To write.
+- 飲む (のむ) = To drink.
+- 話す (はなす) = To speak.
+- 待つ (まつ) = To wait.
+
+### **B. Ichidan verbs (一段動詞)**
+
+Also called Group 2 verbs.
+
+Examples:
+
+- 食べる (たべる) = To eat.
+- 見る (みる) = To see.
+- 起きる (おきる) = To wake up.
+- 寝る (ねる) = To sleep.
+
+### **C. Irregular verbs (不規則動詞)**
+
+The two primary irregular verbs are:
+
+| Verb | Reading   | Meaning |
+| ---- | --------- | ------- |
+| する   | suru      | To do   |
+| 来る   | くる (kuru) | To come |
+
+Many verbs are formed using する:
+
+- 勉強する = To study.
+- 運動する = To exercise.
+- 料理する = To cook.
+
+## **6. Verb Conjugation (動詞の活用)**
+
+Conjugation means changing a verb's form to express grammatical information.
+
+For example, the verb 食べる can change into different forms.
+
+| Form          | Japanese | Meaning               |
+| ------------- | -------- | --------------------- |
+| Dictionary    | 食べる      | Eat                   |
+| Polite        | 食べます     | Eat                   |
+| Negative      | 食べない     | Do not eat            |
+| Past          | 食べた      | Ate                   |
+| Polite past   | 食べました    | Ate                   |
+| Negative past | 食べなかった   | Did not eat           |
+| Te-form       | 食べて      | Te-form               |
+| Potential     | 食べられる    | Can eat               |
+| Volitional    | 食べよう     | Let's eat / Shall eat |
+
+These forms are not simply different vocabulary words. They are grammatical transformations of the same verb.
+
+## **7. Adjective Types and Conjugation**
+
+Japanese has two major adjective categories.
+
+### **A. い-adjectives**
+
+Examples:
+
+- 高い = Expensive / High.
+- 安い = Cheap.
+- 大きい = Big.
+- 小さい = Small.
+
+They can conjugate directly.
+
+Example using 高い:
+
+| Form                | Japanese | Meaning           |
+| ------------------- | -------- | ----------------- |
+| Present affirmative | 高い       | Is expensive      |
+| Present negative    | 高くない     | Is not expensive  |
+| Past affirmative    | 高かった     | Was expensive     |
+| Past negative       | 高くなかった   | Was not expensive |
+
+### **B. な-adjectives**
+
+Examples:
+
+- 静か = Quiet.
+- 便利 = Convenient.
+- 元気 = Energetic.
+- 有名 = Famous.
+
+They use different conjugation patterns.
+
+Example using 静か:
+
+| Form                | Japanese | Meaning       |
+| ------------------- | -------- | ------------- |
+| Present affirmative | 静かだ      | Is quiet      |
+| Present polite      | 静かです     | Is quiet      |
+| Present negative    | 静かではない   | Is not quiet  |
+| Past affirmative    | 静かだった    | Was quiet     |
+| Past negative       | 静かではなかった | Was not quiet |
+
+**Important:** な-adjectives use な when directly modifying a noun.
+
+Example:
+
+静かな町 = A quiet town.
+
+## **8. Tense and Aspect**
+
+Japanese grammar expresses when an action happens and how it unfolds.
+
+### **A. Tense**
+
+Japanese has two main tense distinctions:
+
+- Non-past.
+- Past.
+
+Example:
+
+| Non-past | Past |
+| -------- | ---- |
+| 食べる      | 食べた  |
+| 行く       | 行った  |
+| 飲む       | 飲んだ  |
+
+The non-past form can express both present habits and future actions, depending on context.
+
+### **B. Aspect**
+
+Aspect describes the state or progression of an action.
+
+One important structure is:
+
+**Verb te-form + いる**
+
+Examples:
+
+- 食べている = Is eating.
+- 勉強している = Is studying.
+- 住んでいる = Lives / Is living.
+
+Depending on the verb and context, this structure can express an ongoing action or a resulting state.
+
+## **9. Affirmative and Negative Forms**
+
+Japanese sentences can express whether something is affirmed or denied.
+
+Examples:
+
+| Affirmative | Negative  |
+| ----------- | --------- |
+| 食べる         | 食べない      |
+| 行く          | 行かない      |
+| 学生です        | 学生ではありません |
+| 高い          | 高くない      |
+| 静かだ         | 静かではない    |
+
+Japanese also distinguishes between polite and plain styles.
+
+## **10. Polite and Plain Speech**
+
+Japanese has different speech styles depending on the situation and relationship between speakers.
+
+### **A. Polite style (丁寧体)**
+
+Commonly uses:
+
+- です
+- ます
+
+Examples:
+
+- 食べます。
+- 行きます。
+- 学生です。
+
+Used in many formal and everyday polite interactions.
+
+### **B. Plain style (普通体)**
+
+Commonly uses dictionary forms and plain conjugations.
+
+Examples:
+
+- 食べる。
+- 行く。
+- 学生だ。
+
+Common in:
+
+- Casual conversations.
+- Diaries.
+- Informal writing.
+- Plain-form clauses within more complex sentences.
+
+Politeness is not simply about changing one verb ending. It also involves vocabulary and social context.
+
+## **11. Sentence Patterns (文型)**
+
+Sentence patterns describe common structures used to communicate particular meanings.
+
+Examples:
+
+| Pattern       | Example       | Meaning                     |
+| ------------- | ------------- | --------------------------- |
+| A は B です      | 私は学生です。       | I am a student.             |
+| A は B ではありません | 私は先生ではありません。  | I am not a teacher.         |
+| A は B が好きです   | 私は猫が好きです。     | I like cats.                |
+| A を V         | 水を飲みます。       | Drink water.                |
+| A に行く         | 学校に行きます。      | Go to school.               |
+| A で V         | 家で勉強します。      | Study at home.              |
+| A より B のほうが   | 犬より猫のほうが好きです。 | I like cats more than dogs. |
+| V たい          | 日本へ行きたいです。    | I want to go to Japan.      |
+
+These are foundational examples, not the complete JLPT grammar syllabus.
+
+## **12. Questions and Question Words**
+
+Japanese questions commonly use か in polite sentences.
+
+Example:
+
+学生ですか。
+
+Are you a student?
+
+Common question words:
+
+| Japanese | Reading | Meaning         |
+| -------- | ------- | --------------- |
+| 何        | なに / なん | What            |
+| 誰        | だれ      | Who             |
+| どこ       | doko    | Where           |
+| いつ       | itsu    | When            |
+| なぜ       | naze    | Why             |
+| どう       | dō      | How             |
+| どれ       | dore    | Which one       |
+| どの       | dono    | Which           |
+| いくら      | ikura   | How much        |
+| 何人       | なんにん    | How many people |
+
+## **13. Modifiers and Relative Clauses**
+
+Japanese allows words and entire clauses to modify nouns.
+
+### **A. Adjective modifying a noun**
+
+Example:
+
+大きい家
+
+A big house.
+
+### **B. Noun modifying another noun**
+
+Example:
+
+日本語の本
+
+A Japanese-language book.
+
+### **C. Relative clauses**
+
+A clause can appear before a noun to describe it.
+
+Example:
+
+私が買った本
+
+The book that I bought.
+
+Breakdown:
+
+- 私 = I.
+- が = Subject marker.
+- 買った = Bought.
+- 本 = Book.
+
+Notice that Japanese places the modifying clause before the noun.
+
+## **14. Connecting Sentences**
+
+Japanese uses different structures to connect words, clauses and sentences.
+
+Examples:
+
+| Structure | Function                                 |
+| --------- | ---------------------------------------- |
+| て-form    | Connects actions or clauses              |
+| から        | Reason / Because                         |
+| けど        | But / Although                           |
+| が         | But / However                            |
+| ので        | Because / Since                          |
+| たり        | Gives non-exhaustive examples of actions |
+| し         | Lists reasons or characteristics         |
+| そして       | And then                                 |
+| それから      | After that                               |
+
+Example:
+
+朝ご飯を食べて、学校へ行きます。
+
+I eat breakfast and then go to school.
+
+## **15. Transitivity and Particles**
+
+Japanese transitive and intransitive verbs often use different particles.
+
+Compare:
+
+| Transitive | Intransitive |
+| ---------- | ------------ |
+| ドアを開ける。    | ドアが開く。       |
+| ドアを閉める。    | ドアが閉まる。      |
+| 電気を消す。     | 電気が消える。      |
+
+The transitive verb commonly takes を to mark its direct object.
+
+The intransitive verb commonly uses が to mark the thing undergoing the event or being described.
+
+This is an important connection between Kotoba and Grammar.
+
+## **16. Giving and Receiving (授受表現)**
+
+Japanese has special verbs and constructions to express giving and receiving.
+
+The three foundational verbs are:
+
+| Japanese | Meaning                 |
+| -------- | ----------------------- |
+| あげる      | To give                 |
+| くれる      | To give to me / my side |
+| もらう      | To receive              |
+
+Examples:
+
+- 私は友達に本をあげました。 = I gave a book to my friend.
+- 友達が私に本をくれました。 = My friend gave me a book.
+- 私は友達に本をもらいました。 = I received a book from my friend.
+
+These expressions also involve social perspective and relationships.
+
+## **17. Keigo (敬語) - Honorific Language**
+
+Keigo is the system of polite and respectful language used in Japanese.
+
+It is particularly important in professional, academic and formal social situations.
+
+Three major categories:
+
+| Category            | Japanese | Function                                      |
+| ------------------- | -------- | --------------------------------------------- |
+| Polite language     | 丁寧語      | Makes speech polite                           |
+| Respectful language | 尊敬語      | Elevates the listener or another person       |
+| Humble language     | 謙譲語      | Lowers the speaker's position to show respect |
+
+Examples:
+
+| Ordinary | Respectful / Humble |
+| -------- | ------------------- |
+| 行く       | いらっしゃる (respectful) |
+| 言う       | おっしゃる (respectful)  |
+| 言う       | 申す (humble)         |
+| 食べる      | 召し上がる (respectful)  |
+| 食べる      | いただく (humble)       |
+
+Keigo is a large topic and deserves dedicated study at higher proficiency levels.
+
+## **18. Important Concepts: Quick Reference**
+
+| Japanese term | Meaning                          |
+| ------------- | -------------------------------- |
+| 文法            | Grammar                          |
+| 文型            | Sentence patterns                |
+| 語順            | Word order                       |
+| 主語            | Subject                          |
+| 述語            | Predicate                        |
+| 主題            | Topic                            |
+| 助詞            | Particles                        |
+| コピュラ          | Copula                           |
+| 動詞            | Verb                             |
+| 五段動詞          | Godan verbs                      |
+| 一段動詞          | Ichidan verbs                    |
+| 不規則動詞         | Irregular verbs                  |
+| 活用            | Conjugation                      |
+| 時制            | Tense                            |
+| 相             | Aspect                           |
+| 肯定            | Affirmative                      |
+| 否定            | Negative                         |
+| 普通体           | Plain style                      |
+| 丁寧体           | Polite style                     |
+| 修飾            | Modification                     |
+| 関係節           | Relative clause                  |
+| 接続            | Connection                       |
+| 授受表現          | Giving and receiving expressions |
+| 敬語            | Honorific language               |
+| 尊敬語           | Respectful language              |
+| 謙譲語           | Humble language                  |
+| 丁寧語           | Polite language                  |
+
+## **19. Concept Check**
+
+1. What is the typical Japanese sentence order?
+2. What is the difference between topic and subject?
+3. Why can Japanese omit subjects?
+4. What are particles, and what functions do they perform?
+5. What is the difference between は and が?
+6. What is a copula?
+7. What are Godan, Ichidan and irregular verbs?
+8. What is conjugation?
+9. What is the difference between tense and aspect?
+10. What is the difference between plain and polite speech?
+11. How do い-adjectives and な-adjectives conjugate differently?
+12. What are relative clauses?
+13. How does the て-form connect actions?
+14. What is the difference between transitive and intransitive sentence structures?
+15. What are あげる, くれる and もらう?
+16. What are the three major categories of Keigo?
+
+File 05 complete
+
+## **Foundation Files Completed**
+
+**01 - Japanese Writing System**
+
+**02 - Japanese Reading & Writing**
+
+**03 - Kanji Fundamentals**
+
+**04 - Kotoba Fundamentals**
+
+**05 - Grammar Fundamentals**
+
+The five foundation files establish the terminology and concepts. The actual JLPT curriculum will teach the Kanji, Kotoba and grammar progressively from N5 through N1.

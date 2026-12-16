@@ -1,0 +1,512 @@
+# **04 - Kotoba Fundamentals (言葉の基礎)**
+
+## **1. Overview**
+
+Kotoba (言葉) means **words or vocabulary**.
+
+In Japanese, vocabulary consists of different types of words that perform different functions in sentences.
+
+Examples:
+
+| Japanese | Reading | Meaning   |
+| -------- | ------- | --------- |
+| 猫        | ねこ      | Cat       |
+| 食べる      | たべる     | To eat    |
+| 美しい      | うつくしい   | Beautiful |
+| 速く       | はやく     | Quickly   |
+| 学校       | がっこう    | School    |
+
+Learning Kotoba is not simply memorising Japanese words. You must understand how words are classified, how they are formed and how they function in sentences.
+
+## **2. Parts of Speech (品詞・ひんし)**
+
+Japanese vocabulary is divided into different grammatical categories called Hinshi (品詞).
+
+The major categories are:
+
+| Japanese | Romaji       | English        |
+| -------- | ------------ | -------------- |
+| 名詞       | Meishi       | Noun           |
+| 動詞       | Dōshi        | Verb           |
+| い形容詞     | I-keiyōshi   | い-adjective    |
+| な形容詞     | Na-keiyōshi  | な-adjective    |
+| 副詞       | Fukushi      | Adverb         |
+| 助詞       | Joshi        | Particle       |
+| 接続詞      | Setsuzokushi | Conjunction    |
+| 代名詞      | Daimeishi    | Pronoun        |
+| 感動詞      | Kandōshi     | Interjection   |
+| 助動詞      | Jodōshi      | Auxiliary verb |
+| 連体詞      | Rentaishi    | Adnominal      |
+
+Let's understand each.
+
+### **A. Nouns (名詞・めいし)**
+
+Nouns identify people, places, objects, concepts and things.
+
+Examples:
+
+| Japanese | Reading | Meaning |
+| -------- | ------- | ------- |
+| 人        | ひと      | Person  |
+| 学校       | がっこう    | School  |
+| 水        | みず      | Water   |
+| 時間       | じかん     | Time    |
+| 友達       | ともだち    | Friend  |
+
+### **B. Verbs (動詞・どうし)**
+
+Verbs describe actions, events and states.
+
+Examples:
+
+| Japanese | Reading | Meaning  |
+| -------- | ------- | -------- |
+| 食べる      | たべる     | To eat   |
+| 飲む       | のむ      | To drink |
+| 行く       | いく      | To go    |
+| 見る       | みる      | To see   |
+| 勉強する     | べんきょうする | To study |
+
+Japanese verbs are divided into three main conjugation groups:
+
+1. 五段動詞 (Godan verbs)
+2. 一段動詞 (Ichidan verbs)
+3. 不規則動詞 (Irregular verbs)
+
+The details of these groups and their conjugations belong in File 05 - Grammar Fundamentals.
+
+### **C. い-adjectives (い形容詞)**
+
+These adjectives generally end in い and can conjugate directly.
+
+Examples:
+
+| Japanese | Reading | Meaning          |
+| -------- | ------- | ---------------- |
+| 高い       | たかい     | Expensive / High |
+| 安い       | やすい     | Cheap            |
+| 大きい      | おおきい    | Big              |
+| 小さい      | ちいさい    | Small            |
+| 美しい      | うつくしい   | Beautiful        |
+
+### **D. な-adjectives (な形容詞)**
+
+These adjectives generally use な when directly modifying a noun.
+
+Examples:
+
+| Japanese | Reading | Meaning             |
+| -------- | ------- | ------------------- |
+| 静か       | しずか     | Quiet               |
+| 元気       | げんき     | Healthy / Energetic |
+| 有名       | ゆうめい    | Famous              |
+| 便利       | べんり     | Convenient          |
+| 親切       | しんせつ    | Kind                |
+
+Example:
+
+- 静かな町 = A quiet town.
+- 便利な道具 = A convenient tool.
+
+### **E. Adverbs (副詞・ふくし)**
+
+Adverbs modify verbs, adjectives or other expressions.
+
+Examples:
+
+| Japanese | Reading | Meaning         |
+| -------- | ------- | --------------- |
+| とても      | とても     | Very            |
+| ゆっくり     | ゆっくり    | Slowly          |
+| 早く       | はやく     | Quickly / Early |
+| たくさん     | たくさん    | A lot           |
+| いつも      | いつも     | Always          |
+
+### **F. Particles (助詞・じょし)**
+
+Particles are grammatical markers that indicate relationships between words and phrases.
+
+Examples:
+
+| Particle | Common function                      |
+| -------- | ------------------------------------ |
+| は        | Topic marker                         |
+| が        | Subject marker                       |
+| を        | Object marker                        |
+| に        | Time, destination, location and more |
+| で        | Place of action, means and more      |
+| の        | Possession / Modification            |
+| と        | With / And / Quotation               |
+| も        | Also / Too                           |
+| へ        | Direction                            |
+
+Particles are extremely important in Japanese grammar. Their full functions and usage will be covered in File 05.
+
+### **G. Conjunctions (接続詞・せつぞくし)**
+
+Conjunctions connect sentences or ideas.
+
+Examples:
+
+| Japanese | Meaning        |
+| -------- | -------------- |
+| そして      | And then       |
+| しかし      | However        |
+| だから      | Therefore      |
+| それとも     | Or             |
+| つまり      | In other words |
+
+### **H. Pronouns (代名詞・だいめいし)**
+
+Pronouns replace nouns or refer to people and things.
+
+Examples:
+
+| Japanese | Meaning |
+| -------- | ------- |
+| 私        | I       |
+| あなた      | You     |
+| 彼        | He      |
+| 彼女       | She     |
+| これ       | This    |
+| それ       | That    |
+
+**Important:** Japanese frequently omits pronouns when the context makes the meaning clear. Pronouns such as あなた are also not used as freely as English "you".
+
+### **I. Interjections (感動詞・かんどうし)**
+
+Interjections express reactions, emotions or conversational responses.
+
+Examples:
+
+| Japanese | Meaning      |
+| -------- | ------------ |
+| ああ       | Ah           |
+| ええ       | Yes / Uh-huh |
+| いいえ      | No           |
+| こんにちは    | Hello        |
+| ありがとう    | Thank you    |
+
+### **J. Auxiliary verbs (助動詞・じょどうし)**
+
+Auxiliary verbs attach to other words to add grammatical meaning, such as tense, negation, politeness or possibility.
+
+Examples:
+
+| Japanese | Function                                |
+| -------- | --------------------------------------- |
+| ます       | Politeness                              |
+| ない       | Negation                                |
+| たい       | Desire                                  |
+| られる      | Potential / Passive, depending on usage |
+| だ        | Copula                                  |
+
+These will be explored in grammar lessons.
+
+### **K. Adnominals (連体詞・れんたいし)**
+
+Adnominals directly modify nouns.
+
+Examples:
+
+| Japanese | Meaning         |
+| -------- | --------------- |
+| この       | This            |
+| その       | That            |
+| あの       | That over there |
+| 大きな      | Big             |
+| 小さな      | Small           |
+
+Example:
+
+- この本 = This book.
+- 大きな家 = A big house.
+
+## **3. Word Origins (語種・ごしゅ)**
+
+Japanese vocabulary comes from different historical and linguistic sources.
+
+There are four useful categories.
+
+### **A. Wago (和語) - Native Japanese Words**
+
+Words originating from native Japanese vocabulary.
+
+Examples:
+
+| Japanese | Reading | Meaning      |
+| -------- | ------- | ------------ |
+| 山        | やま      | Mountain     |
+| 水        | みず      | Water        |
+| 食べる      | たべる     | To eat       |
+| 花        | はな      | Flower       |
+| 心        | こころ     | Heart / Mind |
+
+### **B. Kango (漢語) - Sino-Japanese Words**
+
+Words derived from Chinese vocabulary or constructed using Chinese-derived elements.
+
+They frequently use Onyomi readings.
+
+Examples:
+
+| Japanese | Reading | Meaning   |
+| -------- | ------- | --------- |
+| 学校       | がっこう    | School    |
+| 電話       | でんわ     | Telephone |
+| 経済       | けいざい    | Economy   |
+| 文化       | ぶんか     | Culture   |
+| 社会       | しゃかい    | Society   |
+
+### **C. Gairaigo (外来語) - Loanwords**
+
+Words borrowed from languages other than Chinese, particularly modern Western languages.
+
+They are generally written in Katakana.
+
+Examples:
+
+| Japanese | Origin     | Meaning       |
+| -------- | ---------- | ------------- |
+| テレビ      | Television | TV            |
+| コーヒー     | Coffee     | Coffee        |
+| パン       | Portuguese | Bread         |
+| アルバイト    | German     | Part-time job |
+| コンピューター  | Computer   | Computer      |
+
+### **D. Konshugo (混種語) - Hybrid Words**
+
+Words formed by combining elements from different vocabulary origins.
+
+Examples:
+
+| Japanese | Components      | Meaning    |
+| -------- | --------------- | ---------- |
+| 電子メール    | Kango + Kango   | Email      |
+| 生ビール     | Wago + Gairaigo | Draft beer |
+| 消しゴム     | Wago + Gairaigo | Eraser     |
+
+Understanding these categories helps you recognise patterns in Japanese vocabulary.
+
+## **4. Transitive and Intransitive Verbs**
+
+Japanese verbs have an important distinction:
+
+- 他動詞 (Tadōshi) = Transitive verbs.
+- 自動詞 (Jidōshi) = Intransitive verbs.
+
+### **A. Transitive verbs (他動詞)**
+
+A transitive verb describes an action performed on an object.
+
+Example:
+
+ドアを開ける。
+
+The door is opened by someone.
+
+- ドア = Door.
+- を = Object marker.
+- 開ける = To open something.
+
+### **B. Intransitive verbs (自動詞)**
+
+An intransitive verb describes an event or state that happens without a direct object.
+
+Example:
+
+ドアが開く。
+
+The door opens.
+
+- ドア = Door.
+- が = Subject marker.
+- 開く = To open (by itself).
+
+### **C. Common verb pairs**
+
+| Transitive | Meaning               | Intransitive | Meaning               |
+| ---------- | --------------------- | ------------ | --------------------- |
+| 開ける        | To open something     | 開く           | To open               |
+| 閉める        | To close something    | 閉まる          | To close              |
+| 始める        | To start something    | 始まる          | To begin              |
+| 消す         | To turn something off | 消える          | To go out / Disappear |
+| 落とす        | To drop something     | 落ちる          | To fall               |
+
+These pairs are particularly important for understanding Japanese sentence construction.
+
+## **5. Word Relationships**
+
+Vocabulary is also organised by relationships between words.
+
+### **A. Synonyms (類義語・るいぎご)**
+
+Words with similar or related meanings.
+
+Examples:
+
+- 美しい = Beautiful.
+- きれい = Beautiful / Clean.
+
+They may have similar meanings but are not always interchangeable.
+
+### **B. Antonyms (対義語・たいぎご)**
+
+Words with opposite meanings.
+
+Examples:
+
+| Word | Opposite |
+| ---- | -------- |
+| 大きい  | 小さい      |
+| 高い   | 安い       |
+| 新しい  | 古い       |
+| 早い   | 遅い       |
+| 明るい  | 暗い       |
+
+### **C. Homophones (同音異義語・どうおんいぎご)**
+
+Words that have the same pronunciation but different meanings.
+
+Examples:
+
+| Word | Reading | Meaning    |
+| ---- | ------- | ---------- |
+| 橋    | はし      | Bridge     |
+| 箸    | はし      | Chopsticks |
+| 端    | はし      | Edge       |
+
+Kanji and context help distinguish them.
+
+### **D. Compound words (複合語・ふくごうご)**
+
+Words formed by combining two or more word elements.
+
+Examples:
+
+- 山道 (やまみち) = Mountain path.
+- 花火 (はなび) = Fireworks.
+- 手紙 (てがみ) = Letter.
+
+Remember that Jukugo (熟語) is particularly associated with compound words formed from Kanji, while 複合語 is a broader term for compound words.
+
+### **E. Collocations (連語・れんご)**
+
+Words that naturally occur together.
+
+Examples:
+
+| Japanese | Meaning              |
+| -------- | -------------------- |
+| 写真を撮る    | To take a photograph |
+| ご飯を食べる   | To eat a meal        |
+| 勉強をする    | To study             |
+| 電話をかける   | To make a phone call |
+
+Learning words in natural combinations helps you sound more fluent.
+
+## **6. Counters (助数詞・じょすうし)**
+
+Japanese uses counters when counting objects, people, animals and other things.
+
+Different categories use different counters.
+
+Examples:
+
+| Counter | Used for            | Example |
+| ------- | ------------------- | ------- |
+| 人 (にん)  | People              | 三人      |
+| 個 (こ)   | Small objects       | 三個      |
+| 本 (ほん)  | Long objects        | 三本      |
+| 枚 (まい)  | Flat objects        | 三枚      |
+| 匹 (ひき)  | Small animals       | 三匹      |
+| 冊 (さつ)  | Books               | 三冊      |
+| 台 (だい)  | Machines / Vehicles | 三台      |
+| 回 (かい)  | Occurrences         | 三回      |
+
+Counters often cause changes in pronunciation.
+
+For example:
+
+- 一人 (ひとり) = One person.
+- 二人 (ふたり) = Two people.
+- 三人 (さんにん) = Three people.
+
+Counters deserve dedicated vocabulary and grammar practice.
+
+## **7. Politeness and Register (敬語・文体)**
+
+Japanese vocabulary changes depending on the social situation and level of politeness.
+
+Some useful categories:
+
+| Category | Meaning              |
+| -------- | -------------------- |
+| 普通体      | Plain / Casual style |
+| 丁寧語      | Polite language      |
+| 尊敬語      | Respectful language  |
+| 謙譲語      | Humble language      |
+
+Examples:
+
+| Plain | Polite |
+| ----- | ------ |
+| 食べる   | 食べます   |
+| 行く    | 行きます   |
+| 見る    | 見ます    |
+
+Keigo (敬語) is a broader system of honorific language and includes respectful and humble expressions.
+
+This becomes increasingly important as you progress through intermediate and advanced Japanese.
+
+## **8. Important Concepts: Quick Reference**
+
+| Japanese term | Meaning                    |
+| ------------- | -------------------------- |
+| 言葉            | Kotoba / Vocabulary        |
+| 品詞            | Parts of speech            |
+| 名詞            | Noun                       |
+| 動詞            | Verb                       |
+| い形容詞          | い-adjective                |
+| な形容詞          | な-adjective                |
+| 副詞            | Adverb                     |
+| 助詞            | Particle                   |
+| 接続詞           | Conjunction                |
+| 代名詞           | Pronoun                    |
+| 感動詞           | Interjection               |
+| 助動詞           | Auxiliary verb             |
+| 連体詞           | Adnominal                  |
+| 和語            | Native Japanese vocabulary |
+| 漢語            | Sino-Japanese vocabulary   |
+| 外来語           | Loanwords                  |
+| 混種語           | Hybrid words               |
+| 他動詞           | Transitive verb            |
+| 自動詞           | Intransitive verb          |
+| 類義語           | Synonyms                   |
+| 対義語           | Antonyms                   |
+| 同音異義語         | Homophones                 |
+| 複合語           | Compound words             |
+| 連語            | Collocations               |
+| 助数詞           | Counters                   |
+| 敬語            | Honorific language         |
+
+## **9. Concept Check**
+
+1. What does Kotoba mean?
+2. What are the major parts of speech in Japanese?
+3. What is the difference between a noun and a pronoun?
+4. What is the difference between い-adjectives and な-adjectives?
+5. What is the difference between a particle and a conjunction?
+6. What are Wago, Kango and Gairaigo?
+7. What is Konshugo?
+8. What is the difference between transitive and intransitive verbs?
+9. What are synonyms and antonyms?
+10. What are homophones?
+11. What is the difference between Jukugo and general compound words?
+12. Why does Japanese use counters?
+13. What are the major categories of Keigo?
+
+File 04 complete
+
+**Next: 05 - Grammar Fundamentals (文法の基礎)**, the final foundation file. It will establish Japanese sentence structure, particles, conjugation, tense, modifiers, clauses and politeness before we begin the actual JLPT grammar curriculum.

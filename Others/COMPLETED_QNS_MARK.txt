@@ -1,0 +1,2 @@
+1. ASK LLM Model What else Should I learn.
+2. Someone Can contribute to this Project. For eg, Improving no of KOTOBA/KANJI/BUNPOU
