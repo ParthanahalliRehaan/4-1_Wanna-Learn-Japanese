@@ -1,0 +1,79 @@
+# **Dawn 1: Grammar (文法)**
+
+
+
+2 Sentence Patterns
+
+N5
+
+
+
+Today we'll learn two foundational Japanese sentence patterns.
+
+## **1. A は B です**
+
+**Meaning:** A is B.
+
+**Structure:**
+
+\\[ A + は + B + です \\]
+
+- は: Topic particle (pronounced *wa*).
+- です: Polite sentence ending, expressing "is/am/are" in this pattern.
+
+**Examples:**
+
+| Japanese  | Meaning              |
+| --------- | -------------------- |
+| 私は学生です。   | I am a student.      |
+| これは水です。   | This is water.       |
+| 月曜日は休みです。 | Monday is a holiday. |
+
+**Important:**
+
+- は marks the topic, not necessarily the grammatical subject.
+- です makes the sentence polite.
+- は is written は but pronounced わ when used as a particle.
+
+## **2. A は B じゃありません**
+
+**Meaning:** A is not B.
+
+**Structure:**
+
+\\[ A + は + B + じゃありません \\]
+
+This is the negative form of the previous pattern.
+
+**Examples:**
+
+| Japanese       | Meaning              |
+| -------------- | -------------------- |
+| 私は先生じゃありません。   | I am not a teacher.  |
+| これは水じゃありません。   | This is not water.   |
+| 今日は日曜日じゃありません。 | Today is not Sunday. |
+
+**Important:**
+
+- じゃありません is a polite negative expression.
+- ではありません is a more formal alternative.
+- じゃありません is common in everyday conversation.
+
+## **Grammar comparison**
+
+| Positive | Negative  |
+| -------- | --------- |
+| 学生です     | 学生じゃありません |
+| 先生です     | 先生じゃありません |
+| 水です      | 水じゃありません  |
+
+## **Mini Practice**
+
+Translate these into Japanese:
+
+1. I am a student.
+2. This is water.
+3. I am not a teacher.
+4. Today is Sunday.
+
+Use the two patterns we've learned. I'll correct your sentences and explain every mistake.

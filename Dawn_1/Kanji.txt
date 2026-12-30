@@ -1,0 +1,139 @@
+# Kanji Meaning vs Readings
+
+Example: 日
+
+Meaning: Sun / Day
+
+Kun'yomi (訓読み):
+- ひ (hi) → 日 (ひ) = Sun / Day
+- か (ka) → 三日 (みっか) = Three days / Third day
+
+On'yomi (音読み):
+- ニチ (nichi) → 日曜日 (にちようび) = Sunday
+- ジツ (jitsu) → 平日 (へいじつ) = Weekday
+
+IMPORTANT:
+- Meaning tells us what the kanji represents.
+- Readings tell us how the kanji is pronounced in a word.
+- A reading is not necessarily an independent word.
+- On'yomi does not necessarily have a separate English meaning.
+- Vocabulary meaning depends on the complete word.
+
+---
+
+# **Dawn 1: Kanji (漢字)**
+## **1. 日**
+
+# **日**
+
+**Meaning:** Sun, day
+
+**Stroke count:** 4
+
+**Radical:** 日 (ひ・にち)
+
+**On'yomi (音読み)**
+
+| Reading    | Example     | Meaning |
+| ---------- | ----------- | ------- |
+| ニチ (nichi) | 日曜日 (にちようび) | Sunday  |
+| ジツ (jitsu) | 平日 (へいじつ)   | Weekday |
+
+**Kun'yomi (訓読み)**
+
+| Reading | Example  | Meaning                |
+| ------- | -------- | ---------------------- |
+| ひ (hi)  | 日 (ひ)    | Day / Sun              |
+| か (ka)  | 三日 (みっか) | Third day / Three days |
+
+## **2. 月**
+
+# **月**
+
+**Meaning:** Moon, month
+
+**Stroke count:** 4
+
+**Radical:** 月 (つき)
+
+**On'yomi (音読み)**
+
+| Reading    | Example     | Meaning |
+| ---------- | ----------- | ------- |
+| ゲツ (getsu) | 月曜日 (げつようび) | Monday  |
+| ガツ (gatsu) | 一月 (いちがつ)   | January |
+
+**Kun'yomi (訓読み)**
+
+| Reading    | Example | Meaning |
+| ---------- | ------- | ------- |
+| つき (tsuki) | 月 (つき)  | Moon    |
+
+## **3. 火**
+
+# **火**
+
+**Meaning:** Fire
+
+**Stroke count:** 4
+
+**Radical:** 火 (ひ)
+
+**On'yomi (音読み)**
+
+| Reading | Example    | Meaning |
+| ------- | ---------- | ------- |
+| カ (ka)  | 火曜日 (かようび) | Tuesday |
+
+**Kun'yomi (訓読み)**
+
+| Reading | Example  | Meaning   |
+| ------- | -------- | --------- |
+| ひ (hi)  | 火 (ひ)    | Fire      |
+| ほ (ho)  | 火影 (ほかげ) | Firelight |
+
+## **4. 水**
+
+# **水**
+
+**Meaning:** Water
+
+**Stroke count:** 4
+
+**Radical:** 水 (みず)
+
+**On'yomi (音読み)**
+
+| Reading  | Example     | Meaning   |
+| -------- | ----------- | --------- |
+| スイ (sui) | 水曜日 (すいようび) | Wednesday |
+
+**Kun'yomi (訓読み)**
+
+| Reading   | Example | Meaning |
+| --------- | ------- | ------- |
+| みず (mizu) | 水 (みず)  | Water   |
+
+## **5. 木**
+
+# **木**
+
+**Meaning:** Tree, wood
+
+**Stroke count:** 4
+
+**Radical:** 木 (き)
+
+**On'yomi (音読み)**
+
+| Reading   | Example     | Meaning              |
+| --------- | ----------- | -------------------- |
+| モク (moku) | 木曜日 (もくようび) | Thursday             |
+| ボク (boku) | 木鐸 (ぼくたく)   | Herald / Enlightener |
+
+**Kun'yomi (訓読み)**
+
+| Reading | Example  | Meaning         |
+| ------- | -------- | --------------- |
+| き (ki)  | 木 (き)    | Tree            |
+| こ (ko)  | 木陰 (こかげ) | Shade of a tree |

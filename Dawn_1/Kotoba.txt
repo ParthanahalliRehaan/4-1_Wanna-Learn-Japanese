@@ -1,0 +1,69 @@
+# **Dawn 1: Vocabulary (ことば)**
+
+15 New Kotoba
+
+Today's vocabulary connects our five kanji: 日、月、火、水、木.
+
+## **1. 日 (Sun / Day)**
+
+| Japanese | Hiragana | Meaning   |
+| -------- | -------- | --------- |
+| 今日       | きょう      | Today     |
+| 毎日       | まいにち     | Every day |
+| 日曜日      | にちようび    | Sunday    |
+
+## **2. 月 (Moon / Month)**
+
+| Japanese | Hiragana | Meaning    |
+| -------- | -------- | ---------- |
+| 月曜日      | げつようび    | Monday     |
+| 今月       | こんげつ     | This month |
+| 月        | つき       | Moon       |
+
+## **3. 火 (Fire)**
+
+| Japanese | Hiragana | Meaning   |
+| -------- | -------- | --------- |
+| 火曜日      | かようび     | Tuesday   |
+| 火        | ひ        | Fire      |
+| 花火       | はなび      | Fireworks |
+
+## **4. 水 (Water)**
+
+| Japanese | Hiragana | Meaning                  |
+| -------- | -------- | ------------------------ |
+| 水曜日      | すいようび    | Wednesday                |
+| 水        | みず       | Water                    |
+| 水道       | すいどう     | Water supply / Tap water |
+
+## **5. 木 (Tree / Wood)**
+
+| Japanese | Hiragana | Meaning         |
+| -------- | -------- | --------------- |
+| 木曜日      | もくようび    | Thursday        |
+| 木        | き        | Tree            |
+| 木材       | もくざい     | Lumber / Timber |
+
+## **Vocabulary Summary**
+
+15 WORDS · DAWN 1
+
+| No. | Kotoba | Reading | Meaning      |
+| --- | ------ | ------- | ------------ |
+| 1   | 今日     | きょう     | Today        |
+| 2   | 毎日     | まいにち    | Every day    |
+| 3   | 日曜日    | にちようび   | Sunday       |
+| 4   | 月曜日    | げつようび   | Monday       |
+| 5   | 今月     | こんげつ    | This month   |
+| 6   | 月      | つき      | Moon         |
+| 7   | 火曜日    | かようび    | Tuesday      |
+| 8   | 火      | ひ       | Fire         |
+| 9   | 花火     | はなび     | Fireworks    |
+| 10  | 水曜日    | すいようび   | Wednesday    |
+| 11  | 水      | みず      | Water        |
+| 12  | 水道     | すいどう    | Water supply |
+| 13  | 木曜日    | もくようび   | Thursday     |
+| 14  | 木      | き       | Tree         |
+| 15  | 木材     | もくざい    | Lumber       |
+
+**Learning note:** Notice that 花火 is read はなび, not はなひ. This is an example of rendaku (連濁), where the initial consonant of a component changes from unvoiced to voiced.
