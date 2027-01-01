@@ -9,16 +9,14 @@ japanese-mastery/
 │   ├── 04-Vocabulary.md
 │   └── 05-Grammar.md
 │
-├── Dawn-0/
-│   ├── Kanji.md
-│   ├── Kotoba.md
-│   ├── Grammar.md
-│   └── Reading.md
+├── Kanji-Waitlist/
+│   └── Waitlist.md
 │
-├── Dawn-1/
-│   ├── Kanji.md
-│   ├── Kotoba.md
-│   ├── Grammar.md
-│   └── Reading.md
+├── Dawn-X/
+│    └── Dawn-0/
+│   	├── Kanji.md
+│   	├── Kotoba.md
+│   	├── Grammar.md
+│   	└── Reading.md
 │
 └── ...

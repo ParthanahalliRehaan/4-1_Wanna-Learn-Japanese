@@ -107,17 +107,12 @@ japanese-mastery/
 ├── Kanji-Waitlist/
 │   └── Waitlist.md
 │
-├── Dawn-0/
-│   ├── Kanji.md
-│   ├── Kotoba.md
-│   ├── Grammar.md
-│   └── Reading.md
-│
-├── Dawn-1/
-│   ├── Kanji.md
-│   ├── Kotoba.md
-│   ├── Grammar.md
-│   └── Reading.md
+├── Dawn-X/
+│    └── Dawn-0/
+│   	├── Kanji.md
+│   	├── Kotoba.md
+│   	├── Grammar.md
+│   	└── Reading.md
 │
 └── ...
 ```
